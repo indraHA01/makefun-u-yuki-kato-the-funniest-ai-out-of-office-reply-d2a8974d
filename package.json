@@ -1,0 +1,1 @@
+{"description":"The funniest AI out-of-office reply, under 160 characters — a make.fun bounty entry.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"makefun-u-yuki-kato-the-funniest-ai-out-of-office-reply-d2a8974d","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
